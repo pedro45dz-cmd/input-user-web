@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <form  id="student" >
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name babe" required>
+    <label for="age">Age:</label>
+    <input type="number"  inputmode="numeric" pattern="[0-9]*"  id="age" name="age"  min="1" max="100" placeholder="Enter your age sweetie" required>
+    <label for="email">ur email plzz !! :D</label>
+    <input type="email" id="email" name="email"  placeholder="Enter your email" required>
+    <select id="student-select" required >
+      <option value="">Select a student</option>
+      <option value="physic">physic</option>
+      <option value="math">math</option>
+      <option value="SM">SM</option>
+      <option value="algabra">algabra</option>
+    </select>
+    <button id="sub" type="submit">Submit</button>
+    <p id="par"></p>
+  </form>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
