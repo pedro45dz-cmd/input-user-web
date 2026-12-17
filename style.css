@@ -1,0 +1,125 @@
+/* Reset & Base Styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* Dark background with a subtle green glow at the top */
+  background-color: #0b1110;
+  background-image: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.18) 0%, transparent 60%);
+  color: #e2e8f0;
+  padding: 20px;
+}
+
+/* Form Card Container */
+#student {
+  width: 100%;
+  max-width: 400px;
+  background-color: #131c1a;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid #22332f;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* Smooth entrance animation */
+  animation: fadeUp 0.5s ease-out;
+}
+
+/* Labels */
+label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #a7f3d0;
+  margin-top: 4px;
+}
+
+/* Inputs & Select Dropdown */
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #263b36;
+  background-color: #0d1412;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+  /* Smooth transition for hover and focus */
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+input::placeholder {
+  color: #5c756e;
+}
+
+/* Hover Effect */
+input:hover,
+select:hover {
+  border-color: #10b981;
+}
+
+/* Focus Effect (When typing or selecting) */
+input:focus,
+select:focus {
+  border-color: #34d399;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+  transform: translateY(-1px);
+}
+
+/* Submit Button */
+#sub {
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background-color: #10b981;
+  color: #062118;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+#sub:hover {
+  background-color: #34d399;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+}
+
+#sub:active {
+  transform: translateY(0);
+}
+
+/* Output Result Paragraph */
+#par {
+  margin-top: 20px;
+  max-width: 400px;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #6ee7b7;
+  min-height: 24px;
+  transition: opacity 0.3s ease;
+}
+
+/* Keyframes for Form Entrance */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
